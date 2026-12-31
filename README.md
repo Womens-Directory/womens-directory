@@ -52,7 +52,7 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 
 # Installation
 
-WD uses Ruby 3.0.0, Node 16.14.0 and Postgres 14.
+WD uses Ruby 3.2.11, Node 16.14.0 and Postgres 14.
 
 Start your Postgres server locally. On Mac, [Postgres.app](https://postgresapp.com) is a good option.
 
